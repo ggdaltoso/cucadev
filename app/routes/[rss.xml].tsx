@@ -57,8 +57,8 @@ export const loader: LoaderFunction = async () => {
           ? new Date(post.date).toUTCString()
           : undefined,
         title: post.title,
-        link: `https://lucascoelho.dev/blog/${post.slug}`,
-        guid: `https://lucascoelho.dev/blog/${post.slug}`,
+        link: `https://cucadev.ggdaltoso.dev/blog/${post.slug}`,
+        guid: `https://cucadev.ggdaltoso.dev/blog/${post.slug}`,
         content: html,
       };
     }),
@@ -75,7 +75,7 @@ export const loader: LoaderFunction = async () => {
     title: "Lucas Coelho",
     description:
       "Where I share some thoughts about software and other personal interests",
-    link: "https://lucascoelho.dev/blog",
+    link: "https://cucadev.ggdaltoso.dev/blog",
     entries: entries.sort(sortByDate),
   });
 

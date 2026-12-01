@@ -81,7 +81,7 @@ export default function KingOfParties() {
           width="560"
           height="315"
           title="King of Parties Gameplay"
-          src="https://www.youtube-nocookie.com/embed/FMZOk2F4W_w?enablejsapi=1&origin=http://lucascoelho.dev/kop"
+          src="https://www.youtube-nocookie.com/embed/FMZOk2F4W_w?enablejsapi=1&origin=https://cucadev.ggdaltoso.dev"
           allow="encrypted-media;"
           allowFullScreen
         ></iframe>
